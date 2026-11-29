@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#110e15">
+<title>Cocktail Lab</title>
+<link rel="icon" href="icon-192.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="main.js"></script>
+</head>
+<body>
+<header class="top"><div class="wrap head">
+<a class="brand" href="#catalogo"><img src="icon-192.png" alt=""> Cocktail<span>Lab</span></a>
+<nav aria-label="Secciones">
+<a href="#catalogo">Tragos</a><a href="#favoritos">Favoritos</a><a href="#bar">Mi bar</a><a href="#compras">Compras</a>
+</nav><button id="install" class="outline">Instalar</button></div></header>
+<main class="wrap">
+<section class="hero" id="hero"><div class="lead"><h1>Buenos tragos.<br><em>Buena junta.</em></h1>
+<p>100 recetas para preparar en casa.</p>
+<div class="actions"><button id="random" class="primary">↻ Sorprendeme</button><button id="new" class="outline">+ Crear receta</button></div></div>
+<div class="hero-image"></div></section>
+<section id="browse">
+<div class="section-title"><div><h2 id="heading">Explorá los tragos</h2><p id="count" aria-live="polite"></p></div></div>
+<div id="filters">
+<div class="search"><span aria-hidden="true">⌕</span><input id="query" type="search" placeholder="Buscá por nombre o ingrediente" aria-label="Buscar tragos"></div>
+<div class="selects"><select id="flavor" aria-label="Sabor"></select><select id="level" aria-label="Dificultad"></select><button id="clear" class="outline">Limpiar</button></div>
+<div id="categories" class="chips" aria-label="Bebida"></div>
+</div>
+<div id="cards" class="grid"></div>
+</section>
+<section id="bar" hidden></section><section id="shopping" hidden></section>
+</main>
+<footer class="wrap"><span>Cocktail Lab</span><span id="offline" role="status"></span></footer>
+<dialog id="dialog" aria-label="Detalles de Cocktail Lab"><div id="dialog-body"></div></dialog>
+<div class="toast" id="toast" role="status"></div>
+</body></html>

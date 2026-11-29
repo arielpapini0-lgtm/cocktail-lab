@@ -1,0 +1,3162 @@
+[
+  {
+    "id": "r001",
+    "name": "Destornillador",
+    "category": "Vodka",
+    "flavor": "Frutal",
+    "level": "Fácil",
+    "time": 3,
+    "glass": "Vaso alto",
+    "ice": 0.3,
+    "ingredients": [
+      [
+        "Vodka",
+        45.0
+      ],
+      [
+        "Jugo de naranja",
+        120.0
+      ]
+    ],
+    "steps": [
+      "Enfriá el vaso alto y agregá hielo.",
+      "Verté vodka y jugo de naranja en el vaso.",
+      "Mezclá brevemente con una cuchara y serví bien frío."
+    ],
+    "image": "img/001.webp"
+  },
+  {
+    "id": "r002",
+    "name": "Moscow Mule",
+    "category": "Vodka",
+    "flavor": "Picante",
+    "level": "Fácil",
+    "time": 3,
+    "glass": "Vaso alto",
+    "ice": 0.3,
+    "ingredients": [
+      [
+        "Vodka",
+        45.0
+      ],
+      [
+        "Jugo de lima",
+        15.0
+      ],
+      [
+        "Cerveza de jengibre",
+        110.0
+      ]
+    ],
+    "steps": [
+      "Enfriá el vaso alto y agregá hielo.",
+      "Verté vodka y jugo de lima en el vaso.",
+      "Completá con cerveza de jengibre y mezclá una vez, con suavidad."
+    ],
+    "image": "img/002.webp"
+  },
+  {
+    "id": "r003",
+    "name": "Cape Codder",
+    "category": "Vodka",
+    "flavor": "Frutal",
+    "level": "Fácil",
+    "time": 3,
+    "glass": "Vaso alto",
+    "ice": 0.3,
+    "ingredients": [
+      [
+        "Vodka",
+        45.0
+      ],
+      [
+        "Jugo de arándanos",
+        110.0
+      ],
+      [
+        "Jugo de lima",
+        10.0
+      ]
+    ],
+    "steps": [
+      "Enfriá el vaso alto y agregá hielo.",
+      "Verté vodka, jugo de arándanos y jugo de lima en el vaso.",
+      "Mezclá brevemente con una cuchara y serví bien frío."
+    ],
+    "image": "img/003.webp"
+  },
+  {
+    "id": "r004",
+    "name": "Sea Breeze",
+    "category": "Vodka",
+    "flavor": "Cítrico",
+    "level": "Fácil",
+    "time": 3,
+    "glass": "Vaso alto",
+    "ice": 0.3,
+    "ingredients": [
+      [
+        "Vodka",
+        40.0
+      ],
+      [
+        "Jugo de arándanos",
+        80.0
+      ],
+      [
+        "Jugo de pomelo",
+        50.0
+      ]
+    ],
+    "steps": [
+      "Enfriá el vaso alto y agregá hielo.",
+      "Verté vodka, jugo de arándanos y jugo de pomelo en el vaso.",
+      "Mezclá brevemente con una cuchara y serví bien frío."
+    ],
+    "image": "img/004.webp"
+  },
+  {
+    "id": "r005",
+    "name": "Bay Breeze",
+    "category": "Vodka",
+    "flavor": "Tropical",
+    "level": "Fácil",
+    "time": 3,
+    "glass": "Vaso alto",
+    "ice": 0.3,
+    "ingredients": [
+      [
+        "Vodka",
+        40.0
+      ],
+      [
+        "Jugo de arándanos",
+        75.0
+      ],
+      [
+        "Jugo de ananá",
+        60.0
+      ]
+    ],
+    "steps": [
+      "Enfriá el vaso alto y agregá hielo.",
+      "Verté vodka, jugo de arándanos y jugo de ananá en el vaso.",
+      "Mezclá brevemente con una cuchara y serví bien frío."
+    ],
+    "image": "img/005.webp"
+  },
+  {
+    "id": "r006",
+    "name": "Madras",
+    "category": "Vodka",
+    "flavor": "Frutal",
+    "level": "Fácil",
+    "time": 3,
+    "glass": "Vaso alto",
+    "ice": 0.3,
+    "ingredients": [
+      [
+        "Vodka",
+        40.0
+      ],
+      [
+        "Jugo de arándanos",
+        80.0
+      ],
+      [
+        "Jugo de naranja",
+        50.0
+      ]
+    ],
+    "steps": [
+      "Enfriá el vaso alto y agregá hielo.",
+      "Verté vodka, jugo de arándanos y jugo de naranja en el vaso.",
+      "Mezclá brevemente con una cuchara y serví bien frío."
+    ],
+    "image": "img/006.webp"
+  },
+  {
+    "id": "r007",
+    "name": "Greyhound de vodka",
+    "category": "Vodka",
+    "flavor": "Cítrico",
+    "level": "Fácil",
+    "time": 3,
+    "glass": "Vaso alto",
+    "ice": 0.3,
+    "ingredients": [
+      [
+        "Vodka",
+        45.0
+      ],
+      [
+        "Jugo de pomelo",
+        120.0
+      ]
+    ],
+    "steps": [
+      "Enfriá el vaso alto y agregá hielo.",
+      "Verté vodka y jugo de pomelo en el vaso.",
+      "Mezclá brevemente con una cuchara y serví bien frío."
+    ],
+    "image": "img/007.webp"
+  },
+  {
+    "id": "r008",
+    "name": "Salty Dog de vodka",
+    "category": "Vodka",
+    "flavor": "Cítrico",
+    "level": "Fácil",
+    "time": 4,
+    "glass": "Vaso alto",
+    "ice": 0.3,
+    "ingredients": [
+      [
+        "Vodka",
+        45.0
+      ],
+      [
+        "Jugo de pomelo",
+        115.0
+      ],
+      [
+        "Jugo de limón",
+        5.0
+      ]
+    ],
+    "steps": [
+      "Humedecé medio borde con limón y apoyalo sobre sal.",
+      "Enfriá el vaso alto y agregá hielo.",
+      "Verté vodka, jugo de pomelo y jugo de limón en el vaso.",
+      "Mezclá brevemente con una cuchara y serví bien frío."
+    ],
+    "image": "img/008.webp"
+  },
+  {
+    "id": "r009",
+    "name": "Bloody Mary",
+    "category": "Vodka",
+    "flavor": "Picante",
+    "level": "Media",
+    "time": 5,
+    "glass": "Vaso alto",
+    "ice": 0.25,
+    "ingredients": [
+      [
+        "Vodka",
+        45.0
+      ],
+      [
+        "Jugo de tomate",
+        120.0
+      ],
+      [
+        "Jugo de limón",
+        15.0
+      ],
+      [
+        "Salsa inglesa",
+        3.0
+      ],
+      [
+        "Salsa picante",
+        2.0
+      ]
+    ],
+    "steps": [
+      "Mezclá vodka, jugo de tomate, jugo de limón, salsa inglesa y salsa picante en una jarra.",
+      "Pasá la mezcla dos veces entre dos vasos con hielo para enfriarla.",
+      "Serví en un vaso alto con hielo fresco."
+    ],
+    "image": "img/009.webp"
+  },
+  {
+    "id": "r010",
+    "name": "Black Russian",
+    "category": "Vodka",
+    "flavor": "Café",
+    "level": "Fácil",
+    "time": 3,
+    "glass": "Vaso corto",
+    "ice": 0.24,
+    "ingredients": [
+      [
+        "Vodka",
+        45.0
+      ],
+      [
+        "Licor de café",
+        25.0
+      ]
+    ],
+    "steps": [
+      "Poné hielo en un vaso corto.",
+      "Agregá vodka y licor de café.",
+      "Revolvé con una cuchara hasta que el vaso esté frío."
+    ],
+    "image": "img/010.webp"
+  },
+  {
+    "id": "r011",
+    "name": "White Russian",
+    "category": "Vodka",
+    "flavor": "Cremoso",
+    "level": "Media",
+    "time": 5,
+    "glass": "Vaso corto",
+    "ice": 0.26,
+    "ingredients": [
+      [
+        "Vodka",
+        40.0
+      ],
+      [
+        "Licor de café",
+        25.0
+      ],
+      [
+        "Crema de leche",
+        30.0
+      ]
+    ],
+    "steps": [
+      "Enfriá un vaso corto con hielo.",
+      "Agregá vodka y licor de café y mezclá.",
+      "Sumá crema de leche despacio sobre el dorso de una cuchara para formar una capa."
+    ],
+    "image": "img/011.webp"
+  },
+  {
+    "id": "r012",
+    "name": "Espresso Martini",
+    "category": "Vodka",
+    "flavor": "Café",
+    "level": "Media",
+    "time": 5,
+    "glass": "Copa cóctel",
+    "ice": 0,
+    "ingredients": [
+      [
+        "Vodka",
+        40.0
+      ],
+      [
+        "Licor de café",
+        25.0
+      ],
+      [
+        "Café espresso frío",
+        35.0
+      ],
+      [
+        "Almíbar",
+        5.0
+      ]
+    ],
+    "steps": [
+      "Poné vodka, licor de café, café espresso frío y almíbar en una coctelera con hielo.",
+      "Batí durante 12 segundos.",
+      "Colá en una copa previamente enfriada."
+    ],
+    "image": "img/012.webp"
+  },
+  {
+    "id": "r013",
+    "name": "Cosmopolitan",
+    "category": "Vodka",
+    "flavor": "Cítrico",
+    "level": "Media",
+    "time": 5,
+    "glass": "Copa cóctel",
+    "ice": 0,
+    "ingredients": [
+      [
+        "Vodka",
+        40.0
+      ],
+      [
+        "Licor de naranja",
+        20.0
+      ],
+      [
+        "Jugo de arándanos",
+        30.0
+      ],
+      [
+        "Jugo de lima",
+        15.0
+      ]
+    ],
+    "steps": [
+      "Poné vodka, licor de naranja, jugo de arándanos y jugo de lima en una coctelera con hielo.",
+      "Batí durante 12 segundos.",
+      "Colá en una copa previamente enfriada."
+    ],
+    "image": "img/013.webp"
+  },
+  {
+    "id": "r014",
+    "name": "Kamikaze",
+    "category": "Vodka",
+    "flavor": "Cítrico",
+    "level": "Media",
+    "time": 5,
+    "glass": "Copa cóctel",
+    "ice": 0,
+    "ingredients": [
+      [
+        "Vodka",
+        35.0
+      ],
+      [
+        "Licor de naranja",
+        25.0
+      ],
+      [
+        "Jugo de lima",
+        25.0
+      ]
+    ],
+    "steps": [
+      "Poné vodka, licor de naranja y jugo de lima en una coctelera con hielo.",
+      "Batí durante 12 segundos.",
+      "Colá en una copa previamente enfriada."
+    ],
+    "image": "img/014.webp"
+  },
+  {
+    "id": "r015",
+    "name": "Caipiroska",
+    "category": "Vodka",
+    "flavor": "Cítrico",
+    "level": "Fácil",
+    "time": 3,
+    "glass": "Vaso corto",
+    "ice": 0.24,
+    "ingredients": [
+      [
+        "Vodka",
+        45.0
+      ],
+      [
+        "Jugo de lima",
+        30.0
+      ],
+      [
+        "Almíbar",
+        20.0
+      ]
+    ],
+    "steps": [
+      "Poné hielo en un vaso corto.",
+      "Agregá vodka, jugo de lima y almíbar.",
+      "Revolvé con una cuchara hasta que el vaso esté frío."
+    ],
+    "image": "img/015.webp"
+  },
+  {
+    "id": "r016",
+    "name": "Lemon Drop",
+    "category": "Vodka",
+    "flavor": "Cítrico",
+    "level": "Media",
+    "time": 6,
+    "glass": "Copa cóctel",
+    "ice": 0,
+    "ingredients": [
+      [
+        "Vodka",
+        40.0
+      ],
+      [
+        "Licor de naranja",
+        20.0
+      ],
+      [
+        "Jugo de limón",
+        25.0
+      ],
+      [
+        "Almíbar",
+        15.0
+      ]
+    ],
+    "steps": [
+      "Humedecé medio borde con limón y apoyalo sobre azúcar.",
+      "Poné vodka, licor de naranja, jugo de limón y almíbar en una coctelera con hielo.",
+      "Batí durante 12 segundos.",
+      "Colá en una copa previamente enfriada."
+    ],
+    "image": "img/016.webp"
+  },
+  {
+    "id": "r017",
+    "name": "Blue Lagoon",
+    "category": "Vodka",
+    "flavor": "Cítrico",
+    "level": "Fácil",
+    "time": 3,
+    "glass": "Vaso alto",
+    "ice": 0.3,
+    "ingredients": [
+      [
+        "Vodka",
+        40.0
+      ],
+      [
+        "Curaçao azul",
+        20.0
+      ],
+      [
+        "Gaseosa lima-limón",
+        100.0
+      ],
+      [
+        "Jugo de limón",
+        10.0
+      ]
+    ],
+    "steps": [
+      "Enfriá el vaso alto y agregá hielo.",
+      "Verté vodka, curaçao azul y jugo de limón en el vaso.",
+      "Completá con gaseosa lima-limón y mezclá una vez, con suavidad."
+    ],
+    "image": "img/017.webp"
+  },
+  {
+    "id": "r018",
+    "name": "Sex on the Beach",
+    "category": "Vodka",
+    "flavor": "Frutal",
+    "level": "Fácil",
+    "time": 3,
+    "glass": "Vaso alto",
+    "ice": 0.3,
+    "ingredients": [
+      [
+        "Vodka",
+        40.0
+      ],
+      [
+        "Licor de durazno",
+        20.0
+      ],
+      [
+        "Jugo de naranja",
+        65.0
+      ],
+      [
+        "Jugo de arándanos",
+        55.0
+      ]
+    ],
+    "steps": [
+      "Enfriá el vaso alto y agregá hielo.",
+      "Verté vodka, licor de durazno, jugo de naranja y jugo de arándanos en el vaso.",
+      "Mezclá brevemente con una cuchara y serví bien frío."
+    ],
+    "image": "img/018.webp"
+  },
+  {
+    "id": "r019",
+    "name": "Vodka Collins",
+    "category": "Vodka",
+    "flavor": "Refrescante",
+    "level": "Fácil",
+    "time": 3,
+    "glass": "Vaso alto",
+    "ice": 0.3,
+    "ingredients": [
+      [
+        "Vodka",
+        45.0
+      ],
+      [
+        "Jugo de limón",
+        25.0
+      ],
+      [
+        "Almíbar",
+        15.0
+      ],
+      [
+        "Soda",
+        90.0
+      ]
+    ],
+    "steps": [
+      "Enfriá el vaso alto y agregá hielo.",
+      "Verté vodka, jugo de limón y almíbar en el vaso.",
+      "Completá con soda y mezclá una vez, con suavidad."
+    ],
+    "image": "img/019.webp"
+  },
+  {
+    "id": "r020",
+    "name": "Appletini",
+    "category": "Vodka",
+    "flavor": "Frutal",
+    "level": "Media",
+    "time": 5,
+    "glass": "Copa cóctel",
+    "ice": 0,
+    "ingredients": [
+      [
+        "Vodka",
+        40.0
+      ],
+      [
+        "Licor de manzana verde",
+        25.0
+      ],
+      [
+        "Jugo de manzana",
+        25.0
+      ],
+      [
+        "Jugo de limón",
+        10.0
+      ]
+    ],
+    "steps": [
+      "Poné vodka, licor de manzana verde, jugo de manzana y jugo de limón en una coctelera con hielo.",
+      "Batí durante 12 segundos.",
+      "Colá en una copa previamente enfriada."
+    ],
+    "image": "img/020.webp"
+  },
+  {
+    "id": "r021",
+    "name": "Gin tonic",
+    "category": "Gin",
+    "flavor": "Refrescante",
+    "level": "Fácil",
+    "time": 3,
+    "glass": "Vaso alto",
+    "ice": 0.3,
+    "ingredients": [
+      [
+        "Gin",
+        45.0
+      ],
+      [
+        "Agua tónica",
+        130.0
+      ]
+    ],
+    "steps": [
+      "Enfriá el vaso alto y agregá hielo.",
+      "Verté gin en el vaso.",
+      "Completá con agua tónica y mezclá una vez, con suavidad."
+    ],
+    "image": "img/021.webp"
+  },
+  {
+    "id": "r022",
+    "name": "Tom Collins",
+    "category": "Gin",
+    "flavor": "Cítrico",
+    "level": "Fácil",
+    "time": 3,
+    "glass": "Vaso alto",
+    "ice": 0.3,
+    "ingredients": [
+      [
+        "Gin",
+        45.0
+      ],
+      [
+        "Jugo de limón",
+        25.0
+      ],
+      [
+        "Almíbar",
+        15.0
+      ],
+      [
+        "Soda",
+        90.0
+      ]
+    ],
+    "steps": [
+      "Enfriá el vaso alto y agregá hielo.",
+      "Verté gin, jugo de limón y almíbar en el vaso.",
+      "Completá con soda y mezclá una vez, con suavidad."
+    ],
+    "image": "img/022.webp"
+  },
+  {
+    "id": "r023",
+    "name": "Gimlet",
+    "category": "Gin",
+    "flavor": "Cítrico",
+    "level": "Media",
+    "time": 5,
+    "glass": "Copa cóctel",
+    "ice": 0,
+    "ingredients": [
+      [
+        "Gin",
+        50.0
+      ],
+      [
+        "Jugo de lima",
+        25.0
+      ],
+      [
+        "Almíbar",
+        15.0
+      ]
+    ],
+    "steps": [
+      "Poné gin, jugo de lima y almíbar en una coctelera con hielo.",
+      "Batí durante 12 segundos.",
+      "Colá en una copa previamente enfriada."
+    ],
+    "image": "img/023.webp"
+  },
+  {
+    "id": "r024",
+    "name": "Bee’s Knees",
+    "category": "Gin",
+    "flavor": "Cítrico",
+    "level": "Media",
+    "time": 5,
+    "glass": "Copa cóctel",
+    "ice": 0,
+    "ingredients": [
+      [
+        "Gin",
+        45.0
+      ],
+      [
+        "Jugo de limón",
+        25.0
+      ],
+      [
+        "Jarabe de miel",
+        20.0
+      ]
+    ],
+    "steps": [
+      "Poné gin, jugo de limón y jarabe de miel en una coctelera con hielo.",
+      "Batí durante 12 segundos.",
+      "Colá en una copa previamente enfriada."
+    ],
+    "image": "img/024.webp"
+  },
+  {
+    "id": "r025",
+    "name": "Basil Smash",
+    "category": "Gin",
+    "flavor": "Herbal",
+    "level": "Media",
+    "time": 5,
+    "glass": "Vaso corto",
+    "ice": 0.25,
+    "ingredients": [
+      [
+        "Gin",
+        45.0
+      ],
+      [
+        "Jugo de limón",
+        25.0
+      ],
+      [
+        "Almíbar",
+        15.0
+      ],
+      [
+        "Jugo de albahaca",
+        8.0
+      ]
+    ],
+    "steps": [
+      "Poné gin, jugo de limón, almíbar y jugo de albahaca en una coctelera con hielo.",
+      "Batí durante 12 segundos.",
+      "Colá en un vaso corto con hielo fresco."
+    ],
+    "image": "img/025.webp"
+  },
+  {
+    "id": "r026",
+    "name": "Gin Fizz de lima y miel",
+    "category": "Gin",
+    "flavor": "Refrescante",
+    "level": "Media",
+    "time": 5,
+    "glass": "Vaso alto",
+    "ice": 0.15,
+    "ingredients": [
+      [
+        "Gin",
+        45.0
+      ],
+      [
+        "Jugo de lima",
+        25.0
+      ],
+      [
+        "Jarabe de miel",
+        15.0
+      ],
+      [
+        "Soda",
+        70.0
+      ]
+    ],
+    "steps": [
+      "Poné gin, jugo de lima y jarabe de miel en una coctelera con hielo.",
+      "Batí durante 12 segundos.",
+      "Colá en un vaso frío y completá con soda."
+    ],
+    "image": "img/026.webp"
+  },
+  {
+    "id": "r027",
+    "name": "Negroni",
+    "category": "Gin",
+    "flavor": "Amargo",
+    "level": "Fácil",
+    "time": 3,
+    "glass": "Vaso corto",
+    "ice": 0.24,
+    "ingredients": [
+      [
+        "Gin",
+        30.0
+      ],
+      [
+        "Campari",
+        30.0
+      ],
+      [
+        "Vermut rosso",
+        30.0
+      ]
+    ],
+    "steps": [
+      "Poné hielo en un vaso corto.",
+      "Agregá gin, campari y vermut rosso.",
+      "Revolvé con una cuchara hasta que el vaso esté frío."
+    ],
+    "image": "img/027.webp"
+  },
+  {
+    "id": "r028",
+    "name": "Dry Martini",
+    "category": "Gin",
+    "flavor": "Seco",
+    "level": "Media",
+    "time": 4,
+    "glass": "Copa cóctel",
+    "ice": 0,
+    "ingredients": [
+      [
+        "Gin",
+        55.0
+      ],
+      [
+        "Vermut seco",
+        15.0
+      ]
+    ],
+    "steps": [
+      "Verté gin y vermut seco en un vaso mezclador.",
+      "Agregá hielo y revolvé durante 20 segundos.",
+      "Colá en una copa fría."
+    ],
+    "image": "img/028.webp"
+  },
+  {
+    "id": "r029",
+    "name": "French 75",
+    "category": "Gin",
+    "flavor": "Cítrico",
+    "level": "Media",
+    "time": 5,
+    "glass": "Vaso alto",
+    "ice": 0.15,
+    "ingredients": [
+      [
+        "Gin",
+        30.0
+      ],
+      [
+        "Jugo de limón",
+        15.0
+      ],
+      [
+        "Almíbar",
+        10.0
+      ],
+      [
+        "Espumante brut",
+        65.0
+      ]
+    ],
+    "steps": [
+      "Poné gin, jugo de limón y almíbar en una coctelera con hielo.",
+      "Batí durante 12 segundos.",
+      "Colá en un vaso frío y completá con espumante brut."
+    ],
+    "image": "img/029.webp"
+  },
+  {
+    "id": "r030",
+    "name": "Gin Buck",
+    "category": "Gin",
+    "flavor": "Picante",
+    "level": "Fácil",
+    "time": 3,
+    "glass": "Vaso alto",
+    "ice": 0.3,
+    "ingredients": [
+      [
+        "Gin",
+        45.0
+      ],
+      [
+        "Jugo de limón",
+        15.0
+      ],
+      [
+        "Gaseosa de jengibre",
+        115.0
+      ]
+    ],
+    "steps": [
+      "Enfriá el vaso alto y agregá hielo.",
+      "Verté gin y jugo de limón en el vaso.",
+      "Completá con gaseosa de jengibre y mezclá una vez, con suavidad."
+    ],
+    "image": "img/030.webp"
+  },
+  {
+    "id": "r031",
+    "name": "Pink Gin Tonic",
+    "category": "Gin",
+    "flavor": "Frutal",
+    "level": "Fácil",
+    "time": 3,
+    "glass": "Vaso alto",
+    "ice": 0.3,
+    "ingredients": [
+      [
+        "Gin",
+        40.0
+      ],
+      [
+        "Agua tónica",
+        115.0
+      ],
+      [
+        "Jugo de frutilla",
+        35.0
+      ],
+      [
+        "Jugo de limón",
+        10.0
+      ]
+    ],
+    "steps": [
+      "Enfriá el vaso alto y agregá hielo.",
+      "Verté gin, jugo de frutilla y jugo de limón en el vaso.",
+      "Completá con agua tónica y mezclá una vez, con suavidad."
+    ],
+    "image": "img/031.webp"
+  },
+  {
+    "id": "r032",
+    "name": "Gin de pepino y limón",
+    "category": "Gin",
+    "flavor": "Herbal",
+    "level": "Fácil",
+    "time": 3,
+    "glass": "Vaso alto",
+    "ice": 0.3,
+    "ingredients": [
+      [
+        "Gin",
+        40.0
+      ],
+      [
+        "Jugo de pepino",
+        60.0
+      ],
+      [
+        "Jugo de limón",
+        20.0
+      ],
+      [
+        "Almíbar",
+        10.0
+      ],
+      [
+        "Soda",
+        70.0
+      ]
+    ],
+    "steps": [
+      "Enfriá el vaso alto y agregá hielo.",
+      "Verté gin, jugo de pepino, jugo de limón y almíbar en el vaso.",
+      "Completá con soda y mezclá una vez, con suavidad."
+    ],
+    "image": "img/032.webp"
+  },
+  {
+    "id": "r033",
+    "name": "Bramble",
+    "category": "Gin",
+    "flavor": "Frutal",
+    "level": "Media",
+    "time": 5,
+    "glass": "Vaso corto",
+    "ice": 0.26,
+    "ingredients": [
+      [
+        "Gin",
+        45.0
+      ],
+      [
+        "Jugo de limón",
+        25.0
+      ],
+      [
+        "Almíbar",
+        12.0
+      ],
+      [
+        "Licor de mora",
+        18.0
+      ]
+    ],
+    "steps": [
+      "Enfriá un vaso corto con hielo.",
+      "Agregá gin, jugo de limón y almíbar y mezclá.",
+      "Sumá licor de mora despacio sobre el dorso de una cuchara para formar una capa."
+    ],
+    "image": "img/033.webp"
+  },
+  {
+    "id": "r034",
+    "name": "Southside",
+    "category": "Gin",
+    "flavor": "Herbal",
+    "level": "Media",
+    "time": 5,
+    "glass": "Copa cóctel",
+    "ice": 0,
+    "ingredients": [
+      [
+        "Gin",
+        45.0
+      ],
+      [
+        "Jugo de lima",
+        25.0
+      ],
+      [
+        "Almíbar",
+        18.0
+      ],
+      [
+        "Infusión de menta fría",
+        20.0
+      ]
+    ],
+    "steps": [
+      "Poné gin, jugo de lima, almíbar y infusión de menta fría en una coctelera con hielo.",
+      "Batí durante 12 segundos.",
+      "Colá en una copa previamente enfriada."
+    ],
+    "image": "img/034.webp"
+  },
+  {
+    "id": "r035",
+    "name": "Gin con té y durazno",
+    "category": "Gin",
+    "flavor": "Frutal",
+    "level": "Fácil",
+    "time": 3,
+    "glass": "Vaso alto",
+    "ice": 0.3,
+    "ingredients": [
+      [
+        "Gin",
+        40.0
+      ],
+      [
+        "Té negro frío",
+        80.0
+      ],
+      [
+        "Jugo de durazno",
+        60.0
+      ],
+      [
+        "Jugo de limón",
+        10.0
+      ]
+    ],
+    "steps": [
+      "Enfriá el vaso alto y agregá hielo.",
+      "Verté gin, té negro frío, jugo de durazno y jugo de limón en el vaso.",
+      "Mezclá brevemente con una cuchara y serví bien frío."
+    ],
+    "image": "img/035.webp"
+  },
+  {
+    "id": "r036",
+    "name": "Mojito",
+    "category": "Ron",
+    "flavor": "Herbal",
+    "level": "Fácil",
+    "time": 3,
+    "glass": "Vaso alto",
+    "ice": 0.3,
+    "ingredients": [
+      [
+        "Ron blanco",
+        45.0
+      ],
+      [
+        "Jugo de lima",
+        25.0
+      ],
+      [
+        "Almíbar",
+        18.0
+      ],
+      [
+        "Infusión de menta fría",
+        25.0
+      ],
+      [
+        "Soda",
+        70.0
+      ]
+    ],
+    "steps": [
+      "Enfriá el vaso alto y agregá hielo.",
+      "Verté ron blanco, jugo de lima, almíbar y infusión de menta fría en el vaso.",
+      "Completá con soda y mezclá una vez, con suavidad."
+    ],
+    "image": "img/036.webp"
+  },
+  {
+    "id": "r037",
+    "name": "Daiquiri clásico",
+    "category": "Ron",
+    "flavor": "Cítrico",
+    "level": "Media",
+    "time": 5,
+    "glass": "Copa cóctel",
+    "ice": 0,
+    "ingredients": [
+      [
+        "Ron blanco",
+        50.0
+      ],
+      [
+        "Jugo de lima",
+        25.0
+      ],
+      [
+        "Almíbar",
+        18.0
+      ]
+    ],
+    "steps": [
+      "Poné ron blanco, jugo de lima y almíbar en una coctelera con hielo.",
+      "Batí durante 12 segundos.",
+      "Colá en una copa previamente enfriada."
+    ],
+    "image": "img/037.webp"
+  },
+  {
+    "id": "r038",
+    "name": "Cuba libre",
+    "category": "Ron",
+    "flavor": "Refrescante",
+    "level": "Fácil",
+    "time": 3,
+    "glass": "Vaso alto",
+    "ice": 0.3,
+    "ingredients": [
+      [
+        "Ron blanco",
+        45.0
+      ],
+      [
+        "Jugo de lima",
+        12.0
+      ],
+      [
+        "Gaseosa cola",
+        130.0
+      ]
+    ],
+    "steps": [
+      "Enfriá el vaso alto y agregá hielo.",
+      "Verté ron blanco y jugo de lima en el vaso.",
+      "Completá con gaseosa cola y mezclá una vez, con suavidad."
+    ],
+    "image": "img/038.webp"
+  },
+  {
+    "id": "r039",
+    "name": "Piña colada",
+    "category": "Ron",
+    "flavor": "Cremoso",
+    "level": "Media",
+    "time": 6,
+    "glass": "Vaso alto",
+    "ice": 0.2,
+    "ingredients": [
+      [
+        "Ron blanco",
+        45.0
+      ],
+      [
+        "Jugo de ananá",
+        95.0
+      ],
+      [
+        "Crema de coco",
+        40.0
+      ]
+    ],
+    "steps": [
+      "Poné ron blanco, jugo de ananá y crema de coco en la licuadora.",
+      "Agregá hielo picado de a poco y licuá hasta que quede parejo.",
+      "Serví enseguida en un vaso frío."
+    ],
+    "image": "img/039.webp"
+  },
+  {
+    "id": "r040",
+    "name": "Dark ’n’ Stormy",
+    "category": "Ron",
+    "flavor": "Picante",
+    "level": "Fácil",
+    "time": 3,
+    "glass": "Vaso alto",
+    "ice": 0.3,
+    "ingredients": [
+      [
+        "Ron oscuro",
+        45.0
+      ],
+      [
+        "Cerveza de jengibre",
+        120.0
+      ],
+      [
+        "Jugo de lima",
+        15.0
+      ]
+    ],
+    "steps": [
+      "Enfriá el vaso alto y agregá hielo.",
+      "Verté ron oscuro y jugo de lima en el vaso.",
+      "Completá con cerveza de jengibre y mezclá una vez, con suavidad."
+    ],
+    "image": "img/040.webp"
+  },
+  {
+    "id": "r041",
+    "name": "Hemingway Daiquiri",
+    "category": "Ron",
+    "flavor": "Cítrico",
+    "level": "Media",
+    "time": 5,
+    "glass": "Copa cóctel",
+    "ice": 0,
+    "ingredients": [
+      [
+        "Ron blanco",
+        45.0
+      ],
+      [
+        "Jugo de pomelo",
+        25.0
+      ],
+      [
+        "Jugo de lima",
+        15.0
+      ],
+      [
+        "Licor de marrasquino",
+        15.0
+      ]
+    ],
+    "steps": [
+      "Poné ron blanco, jugo de pomelo, jugo de lima y licor de marrasquino en una coctelera con hielo.",
+      "Batí durante 12 segundos.",
+      "Colá en una copa previamente enfriada."
+    ],
+    "image": "img/041.webp"
+  },
+  {
+    "id": "r042",
+    "name": "Daiquiri de frutilla",
+    "category": "Ron",
+    "flavor": "Frutal",
+    "level": "Media",
+    "time": 6,
+    "glass": "Vaso alto",
+    "ice": 0.2,
+    "ingredients": [
+      [
+        "Ron blanco",
+        45.0
+      ],
+      [
+        "Puré de frutilla",
+        65.0
+      ],
+      [
+        "Jugo de limón",
+        20.0
+      ],
+      [
+        "Almíbar",
+        15.0
+      ]
+    ],
+    "steps": [
+      "Poné ron blanco, puré de frutilla, jugo de limón y almíbar en la licuadora.",
+      "Agregá hielo picado de a poco y licuá hasta que quede parejo.",
+      "Serví enseguida en un vaso frío."
+    ],
+    "image": "img/042.webp"
+  },
+  {
+    "id": "r043",
+    "name": "Planter’s Punch de naranja",
+    "category": "Ron",
+    "flavor": "Tropical",
+    "level": "Fácil",
+    "time": 3,
+    "glass": "Vaso alto",
+    "ice": 0.3,
+    "ingredients": [
+      [
+        "Ron oscuro",
+        45.0
+      ],
+      [
+        "Jugo de naranja",
+        65.0
+      ],
+      [
+        "Jugo de ananá",
+        50.0
+      ],
+      [
+        "Jugo de limón",
+        20.0
+      ],
+      [
+        "Granadina",
+        10.0
+      ]
+    ],
+    "steps": [
+      "Enfriá el vaso alto y agregá hielo.",
+      "Verté ron oscuro, jugo de naranja, jugo de ananá, jugo de limón y granadina en el vaso.",
+      "Mezclá brevemente con una cuchara y serví bien frío."
+    ],
+    "image": "img/043.webp"
+  },
+  {
+    "id": "r044",
+    "name": "Mai Tai casero",
+    "category": "Ron",
+    "flavor": "Tropical",
+    "level": "Media",
+    "time": 5,
+    "glass": "Copa cóctel",
+    "ice": 0,
+    "ingredients": [
+      [
+        "Ron dorado",
+        45.0
+      ],
+      [
+        "Licor de naranja",
+        15.0
+      ],
+      [
+        "Jugo de lima",
+        25.0
+      ],
+      [
+        "Jarabe de almendras",
+        15.0
+      ]
+    ],
+    "steps": [
+      "Poné ron dorado, licor de naranja, jugo de lima y jarabe de almendras en una coctelera con hielo.",
+      "Batí durante 12 segundos.",
+      "Colá en una copa previamente enfriada."
+    ],
+    "image": "img/044.webp"
+  },
+  {
+    "id": "r045",
+    "name": "Ron con manzana y canela",
+    "category": "Ron",
+    "flavor": "Especiado",
+    "level": "Fácil",
+    "time": 3,
+    "glass": "Vaso alto",
+    "ice": 0.3,
+    "ingredients": [
+      [
+        "Ron dorado",
+        40.0
+      ],
+      [
+        "Jugo de manzana",
+        115.0
+      ],
+      [
+        "Jarabe de canela",
+        15.0
+      ],
+      [
+        "Jugo de limón",
+        10.0
+      ]
+    ],
+    "steps": [
+      "Enfriá el vaso alto y agregá hielo.",
+      "Verté ron dorado, jugo de manzana, jarabe de canela y jugo de limón en el vaso.",
+      "Mezclá brevemente con una cuchara y serví bien frío."
+    ],
+    "image": "img/045.webp"
+  },
+  {
+    "id": "r046",
+    "name": "Ron con maracuyá y ananá",
+    "category": "Ron",
+    "flavor": "Tropical",
+    "level": "Fácil",
+    "time": 3,
+    "glass": "Vaso alto",
+    "ice": 0.3,
+    "ingredients": [
+      [
+        "Ron blanco",
+        40.0
+      ],
+      [
+        "Jugo de ananá",
+        75.0
+      ],
+      [
+        "Pulpa de maracuyá",
+        35.0
+      ],
+      [
+        "Jugo de naranja",
+        40.0
+      ]
+    ],
+    "steps": [
+      "Enfriá el vaso alto y agregá hielo.",
+      "Verté ron blanco, jugo de ananá, pulpa de maracuyá y jugo de naranja en el vaso.",
+      "Mezclá brevemente con una cuchara y serví bien frío."
+    ],
+    "image": "img/046.webp"
+  },
+  {
+    "id": "r047",
+    "name": "Ron de coco con pomelo",
+    "category": "Ron",
+    "flavor": "Tropical",
+    "level": "Fácil",
+    "time": 3,
+    "glass": "Vaso alto",
+    "ice": 0.3,
+    "ingredients": [
+      [
+        "Ron de coco",
+        45.0
+      ],
+      [
+        "Jugo de pomelo",
+        95.0
+      ],
+      [
+        "Jugo de lima",
+        10.0
+      ],
+      [
+        "Soda",
+        35.0
+      ]
+    ],
+    "steps": [
+      "Enfriá el vaso alto y agregá hielo.",
+      "Verté ron de coco, jugo de pomelo y jugo de lima en el vaso.",
+      "Completá con soda y mezclá una vez, con suavidad."
+    ],
+    "image": "img/047.webp"
+  },
+  {
+    "id": "r048",
+    "name": "Hotel Nacional casero",
+    "category": "Ron",
+    "flavor": "Tropical",
+    "level": "Media",
+    "time": 5,
+    "glass": "Copa cóctel",
+    "ice": 0,
+    "ingredients": [
+      [
+        "Ron dorado",
+        45.0
+      ],
+      [
+        "Licor de durazno",
+        15.0
+      ],
+      [
+        "Jugo de ananá",
+        40.0
+      ],
+      [
+        "Jugo de lima",
+        20.0
+      ]
+    ],
+    "steps": [
+      "Poné ron dorado, licor de durazno, jugo de ananá y jugo de lima en una coctelera con hielo.",
+      "Batí durante 12 segundos.",
+      "Colá en una copa previamente enfriada."
+    ],
+    "image": "img/048.webp"
+  },
+  {
+    "id": "r049",
+    "name": "Ron con café y cacao",
+    "category": "Ron",
+    "flavor": "Café",
+    "level": "Media",
+    "time": 5,
+    "glass": "Copa cóctel",
+    "ice": 0,
+    "ingredients": [
+      [
+        "Ron oscuro",
+        40.0
+      ],
+      [
+        "Café espresso frío",
+        40.0
+      ],
+      [
+        "Licor de cacao",
+        20.0
+      ],
+      [
+        "Almíbar",
+        8.0
+      ]
+    ],
+    "steps": [
+      "Poné ron oscuro, café espresso frío, licor de cacao y almíbar en una coctelera con hielo.",
+      "Batí durante 12 segundos.",
+      "Colá en una copa previamente enfriada."
+    ],
+    "image": "img/049.webp"
+  },
+  {
+    "id": "r050",
+    "name": "Batida de banana y ron",
+    "category": "Ron",
+    "flavor": "Cremoso",
+    "level": "Media",
+    "time": 6,
+    "glass": "Vaso alto",
+    "ice": 0.2,
+    "ingredients": [
+      [
+        "Ron blanco",
+        40.0
+      ],
+      [
+        "Puré de banana",
+        65.0
+      ],
+      [
+        "Leche",
+        70.0
+      ],
+      [
+        "Jarabe de miel",
+        15.0
+      ]
+    ],
+    "steps": [
+      "Poné ron blanco, puré de banana, leche y jarabe de miel en la licuadora.",
+      "Agregá hielo picado de a poco y licuá hasta que quede parejo.",
+      "Serví enseguida en un vaso frío."
+    ],
+    "image": "img/050.webp"
+  },
+  {
+    "id": "r051",
+    "name": "Whisky Sour",
+    "category": "Whisky",
+    "flavor": "Cítrico",
+    "level": "Media",
+    "time": 5,
+    "glass": "Copa cóctel",
+    "ice": 0,
+    "ingredients": [
+      [
+        "Whisky bourbon",
+        50.0
+      ],
+      [
+        "Jugo de limón",
+        25.0
+      ],
+      [
+        "Almíbar",
+        20.0
+      ]
+    ],
+    "steps": [
+      "Poné whisky bourbon, jugo de limón y almíbar en una coctelera con hielo.",
+      "Batí durante 12 segundos.",
+      "Colá en una copa previamente enfriada."
+    ],
+    "image": "img/051.webp"
+  },
+  {
+    "id": "r052",
+    "name": "Old Fashioned",
+    "category": "Whisky",
+    "flavor": "Especiado",
+    "level": "Fácil",
+    "time": 3,
+    "glass": "Vaso corto",
+    "ice": 0.24,
+    "ingredients": [
+      [
+        "Whisky bourbon",
+        50.0
+      ],
+      [
+        "Almíbar",
+        7.0
+      ],
+      [
+        "Angostura",
+        2.0
+      ]
+    ],
+    "steps": [
+      "Poné hielo en un vaso corto.",
+      "Agregá whisky bourbon, almíbar y angostura.",
+      "Revolvé con una cuchara hasta que el vaso esté frío."
+    ],
+    "image": "img/052.webp"
+  },
+  {
+    "id": "r053",
+    "name": "Manhattan",
+    "category": "Whisky",
+    "flavor": "Seco",
+    "level": "Media",
+    "time": 4,
+    "glass": "Copa cóctel",
+    "ice": 0,
+    "ingredients": [
+      [
+        "Whisky de centeno",
+        50.0
+      ],
+      [
+        "Vermut rosso",
+        25.0
+      ],
+      [
+        "Angostura",
+        2.0
+      ]
+    ],
+    "steps": [
+      "Verté whisky de centeno, vermut rosso y angostura en un vaso mezclador.",
+      "Agregá hielo y revolvé durante 20 segundos.",
+      "Colá en una copa fría."
+    ],
+    "image": "img/053.webp"
+  },
+  {
+    "id": "r054",
+    "name": "Rob Roy",
+    "category": "Whisky",
+    "flavor": "Seco",
+    "level": "Media",
+    "time": 4,
+    "glass": "Copa cóctel",
+    "ice": 0,
+    "ingredients": [
+      [
+        "Whisky escocés",
+        50.0
+      ],
+      [
+        "Vermut rosso",
+        25.0
+      ],
+      [
+        "Angostura",
+        2.0
+      ]
+    ],
+    "steps": [
+      "Verté whisky escocés, vermut rosso y angostura en un vaso mezclador.",
+      "Agregá hielo y revolvé durante 20 segundos.",
+      "Colá en una copa fría."
+    ],
+    "image": "img/054.webp"
+  },
+  {
+    "id": "r055",
+    "name": "Highball de whisky",
+    "category": "Whisky",
+    "flavor": "Refrescante",
+    "level": "Fácil",
+    "time": 3,
+    "glass": "Vaso alto",
+    "ice": 0.3,
+    "ingredients": [
+      [
+        "Whisky escocés",
+        45.0
+      ],
+      [
+        "Soda",
+        125.0
+      ]
+    ],
+    "steps": [
+      "Enfriá el vaso alto y agregá hielo.",
+      "Verté whisky escocés en el vaso.",
+      "Completá con soda y mezclá una vez, con suavidad."
+    ],
+    "image": "img/055.webp"
+  },
+  {
+    "id": "r056",
+    "name": "Whisky Ginger",
+    "category": "Whisky",
+    "flavor": "Picante",
+    "level": "Fácil",
+    "time": 3,
+    "glass": "Vaso alto",
+    "ice": 0.3,
+    "ingredients": [
+      [
+        "Whisky escocés",
+        45.0
+      ],
+      [
+        "Gaseosa de jengibre",
+        125.0
+      ],
+      [
+        "Jugo de lima",
+        10.0
+      ]
+    ],
+    "steps": [
+      "Enfriá el vaso alto y agregá hielo.",
+      "Verté whisky escocés y jugo de lima en el vaso.",
+      "Completá con gaseosa de jengibre y mezclá una vez, con suavidad."
+    ],
+    "image": "img/056.webp"
+  },
+  {
+    "id": "r057",
+    "name": "Godfather",
+    "category": "Whisky",
+    "flavor": "Dulce",
+    "level": "Fácil",
+    "time": 3,
+    "glass": "Vaso corto",
+    "ice": 0.24,
+    "ingredients": [
+      [
+        "Whisky escocés",
+        45.0
+      ],
+      [
+        "Amaretto",
+        20.0
+      ]
+    ],
+    "steps": [
+      "Poné hielo en un vaso corto.",
+      "Agregá whisky escocés y amaretto.",
+      "Revolvé con una cuchara hasta que el vaso esté frío."
+    ],
+    "image": "img/057.webp"
+  },
+  {
+    "id": "r058",
+    "name": "Boulevardier",
+    "category": "Whisky",
+    "flavor": "Amargo",
+    "level": "Fácil",
+    "time": 3,
+    "glass": "Vaso corto",
+    "ice": 0.24,
+    "ingredients": [
+      [
+        "Whisky bourbon",
+        45.0
+      ],
+      [
+        "Campari",
+        25.0
+      ],
+      [
+        "Vermut rosso",
+        25.0
+      ]
+    ],
+    "steps": [
+      "Poné hielo en un vaso corto.",
+      "Agregá whisky bourbon, campari y vermut rosso.",
+      "Revolvé con una cuchara hasta que el vaso esté frío."
+    ],
+    "image": "img/058.webp"
+  },
+  {
+    "id": "r059",
+    "name": "New York Sour",
+    "category": "Whisky",
+    "flavor": "Cítrico",
+    "level": "Difícil",
+    "time": 6,
+    "glass": "Vaso corto",
+    "ice": 0.25,
+    "ingredients": [
+      [
+        "Whisky bourbon",
+        45.0
+      ],
+      [
+        "Jugo de limón",
+        25.0
+      ],
+      [
+        "Almíbar",
+        18.0
+      ],
+      [
+        "Vino tinto",
+        20.0
+      ]
+    ],
+    "steps": [
+      "Batí whisky bourbon, jugo de limón y almíbar con hielo durante 12 segundos.",
+      "Colá en un vaso corto con hielo fresco.",
+      "Verté vino tinto muy despacio sobre el dorso de una cuchara para que quede arriba."
+    ],
+    "image": "img/059.webp"
+  },
+  {
+    "id": "r060",
+    "name": "Whisky con manzana y miel",
+    "category": "Whisky",
+    "flavor": "Frutal",
+    "level": "Fácil",
+    "time": 3,
+    "glass": "Vaso alto",
+    "ice": 0.3,
+    "ingredients": [
+      [
+        "Whisky bourbon",
+        40.0
+      ],
+      [
+        "Jugo de manzana",
+        105.0
+      ],
+      [
+        "Jarabe de miel",
+        15.0
+      ],
+      [
+        "Jugo de limón",
+        15.0
+      ]
+    ],
+    "steps": [
+      "Enfriá el vaso alto y agregá hielo.",
+      "Verté whisky bourbon, jugo de manzana, jarabe de miel y jugo de limón en el vaso.",
+      "Mezclá brevemente con una cuchara y serví bien frío."
+    ],
+    "image": "img/060.webp"
+  },
+  {
+    "id": "r061",
+    "name": "Margarita",
+    "category": "Tequila",
+    "flavor": "Cítrico",
+    "level": "Media",
+    "time": 5,
+    "glass": "Copa margarita",
+    "ice": 0,
+    "ingredients": [
+      [
+        "Tequila blanco",
+        45.0
+      ],
+      [
+        "Licor de naranja",
+        22.0
+      ],
+      [
+        "Jugo de lima",
+        28.0
+      ]
+    ],
+    "steps": [
+      "Humedecé medio borde con limón y apoyalo sobre sal.",
+      "Poné tequila blanco, licor de naranja y jugo de lima en una coctelera con hielo.",
+      "Batí durante 12 segundos.",
+      "Colá en una copa previamente enfriada."
+    ],
+    "image": "img/061.webp"
+  },
+  {
+    "id": "r062",
+    "name": "Paloma",
+    "category": "Tequila",
+    "flavor": "Cítrico",
+    "level": "Fácil",
+    "time": 4,
+    "glass": "Vaso alto",
+    "ice": 0.3,
+    "ingredients": [
+      [
+        "Tequila blanco",
+        45.0
+      ],
+      [
+        "Gaseosa de pomelo",
+        120.0
+      ],
+      [
+        "Jugo de lima",
+        15.0
+      ]
+    ],
+    "steps": [
+      "Humedecé medio borde con limón y apoyalo sobre sal.",
+      "Enfriá el vaso alto y agregá hielo.",
+      "Verté tequila blanco y jugo de lima en el vaso.",
+      "Completá con gaseosa de pomelo y mezclá una vez, con suavidad."
+    ],
+    "image": "img/062.webp"
+  },
+  {
+    "id": "r063",
+    "name": "Tequila Sunrise",
+    "category": "Tequila",
+    "flavor": "Frutal",
+    "level": "Fácil",
+    "time": 4,
+    "glass": "Vaso alto",
+    "ice": 0.32,
+    "ingredients": [
+      [
+        "Tequila blanco",
+        45.0
+      ],
+      [
+        "Jugo de naranja",
+        125.0
+      ],
+      [
+        "Granadina",
+        12.0
+      ]
+    ],
+    "steps": [
+      "Llená un vaso alto con hielo.",
+      "Agregá tequila blanco y jugo de naranja y mezclá.",
+      "Verté granadina por el costado y dejá que baje al fondo."
+    ],
+    "image": "img/063.webp"
+  },
+  {
+    "id": "r064",
+    "name": "Ranch Water",
+    "category": "Tequila",
+    "flavor": "Refrescante",
+    "level": "Fácil",
+    "time": 3,
+    "glass": "Vaso alto",
+    "ice": 0.3,
+    "ingredients": [
+      [
+        "Tequila blanco",
+        45.0
+      ],
+      [
+        "Jugo de lima",
+        22.0
+      ],
+      [
+        "Soda",
+        115.0
+      ]
+    ],
+    "steps": [
+      "Enfriá el vaso alto y agregá hielo.",
+      "Verté tequila blanco y jugo de lima en el vaso.",
+      "Completá con soda y mezclá una vez, con suavidad."
+    ],
+    "image": "img/064.webp"
+  },
+  {
+    "id": "r065",
+    "name": "Matador de ananá",
+    "category": "Tequila",
+    "flavor": "Tropical",
+    "level": "Media",
+    "time": 5,
+    "glass": "Copa cóctel",
+    "ice": 0,
+    "ingredients": [
+      [
+        "Tequila blanco",
+        45.0
+      ],
+      [
+        "Jugo de ananá",
+        60.0
+      ],
+      [
+        "Jugo de lima",
+        20.0
+      ]
+    ],
+    "steps": [
+      "Poné tequila blanco, jugo de ananá y jugo de lima en una coctelera con hielo.",
+      "Batí durante 12 segundos.",
+      "Colá en una copa previamente enfriada."
+    ],
+    "image": "img/065.webp"
+  },
+  {
+    "id": "r066",
+    "name": "Mexican Mule",
+    "category": "Tequila",
+    "flavor": "Picante",
+    "level": "Fácil",
+    "time": 3,
+    "glass": "Vaso alto",
+    "ice": 0.3,
+    "ingredients": [
+      [
+        "Tequila blanco",
+        45.0
+      ],
+      [
+        "Cerveza de jengibre",
+        115.0
+      ],
+      [
+        "Jugo de lima",
+        15.0
+      ]
+    ],
+    "steps": [
+      "Enfriá el vaso alto y agregá hielo.",
+      "Verté tequila blanco y jugo de lima en el vaso.",
+      "Completá con cerveza de jengibre y mezclá una vez, con suavidad."
+    ],
+    "image": "img/066.webp"
+  },
+  {
+    "id": "r067",
+    "name": "Juan Collins",
+    "category": "Tequila",
+    "flavor": "Cítrico",
+    "level": "Fácil",
+    "time": 3,
+    "glass": "Vaso alto",
+    "ice": 0.3,
+    "ingredients": [
+      [
+        "Tequila reposado",
+        45.0
+      ],
+      [
+        "Jugo de limón",
+        25.0
+      ],
+      [
+        "Almíbar",
+        15.0
+      ],
+      [
+        "Soda",
+        85.0
+      ]
+    ],
+    "steps": [
+      "Enfriá el vaso alto y agregá hielo.",
+      "Verté tequila reposado, jugo de limón y almíbar en el vaso.",
+      "Completá con soda y mezclá una vez, con suavidad."
+    ],
+    "image": "img/067.webp"
+  },
+  {
+    "id": "r068",
+    "name": "Margarita de mango",
+    "category": "Tequila",
+    "flavor": "Tropical",
+    "level": "Media",
+    "time": 6,
+    "glass": "Vaso alto",
+    "ice": 0.2,
+    "ingredients": [
+      [
+        "Tequila blanco",
+        45.0
+      ],
+      [
+        "Licor de naranja",
+        15.0
+      ],
+      [
+        "Puré de mango",
+        65.0
+      ],
+      [
+        "Jugo de lima",
+        20.0
+      ]
+    ],
+    "steps": [
+      "Poné tequila blanco, licor de naranja, puré de mango y jugo de lima en la licuadora.",
+      "Agregá hielo picado de a poco y licuá hasta que quede parejo.",
+      "Serví enseguida en un vaso frío."
+    ],
+    "image": "img/068.webp"
+  },
+  {
+    "id": "r069",
+    "name": "Reposado con vermut y cacao",
+    "category": "Tequila",
+    "flavor": "Especiado",
+    "level": "Media",
+    "time": 4,
+    "glass": "Copa cóctel",
+    "ice": 0,
+    "ingredients": [
+      [
+        "Tequila reposado",
+        45.0
+      ],
+      [
+        "Vermut rosso",
+        25.0
+      ],
+      [
+        "Licor de cacao",
+        10.0
+      ]
+    ],
+    "steps": [
+      "Verté tequila reposado, vermut rosso y licor de cacao en un vaso mezclador.",
+      "Agregá hielo y revolvé durante 20 segundos.",
+      "Colá en una copa fría."
+    ],
+    "image": "img/069.webp"
+  },
+  {
+    "id": "r070",
+    "name": "Tequila con sandía y menta",
+    "category": "Tequila",
+    "flavor": "Frutal",
+    "level": "Fácil",
+    "time": 3,
+    "glass": "Vaso alto",
+    "ice": 0.3,
+    "ingredients": [
+      [
+        "Tequila blanco",
+        40.0
+      ],
+      [
+        "Jugo de sandía",
+        95.0
+      ],
+      [
+        "Infusión de menta fría",
+        25.0
+      ],
+      [
+        "Jugo de lima",
+        15.0
+      ]
+    ],
+    "steps": [
+      "Enfriá el vaso alto y agregá hielo.",
+      "Verté tequila blanco, jugo de sandía, infusión de menta fría y jugo de lima en el vaso.",
+      "Mezclá brevemente con una cuchara y serví bien frío."
+    ],
+    "image": "img/070.webp"
+  },
+  {
+    "id": "r071",
+    "name": "Fernet con Coca",
+    "category": "Fernet · Gancia · Aperitivos",
+    "flavor": "Amargo",
+    "level": "Fácil",
+    "time": 3,
+    "glass": "Vaso alto",
+    "ice": 0.3,
+    "ingredients": [
+      [
+        "Fernet",
+        45.0
+      ],
+      [
+        "Gaseosa cola",
+        105.0
+      ]
+    ],
+    "steps": [
+      "Enfriá el vaso alto y agregá hielo.",
+      "Verté fernet en el vaso.",
+      "Completá con gaseosa cola y mezclá una vez, con suavidad."
+    ],
+    "image": "img/071.webp"
+  },
+  {
+    "id": "r072",
+    "name": "Fernet con pomelo",
+    "category": "Fernet · Gancia · Aperitivos",
+    "flavor": "Amargo",
+    "level": "Fácil",
+    "time": 3,
+    "glass": "Vaso alto",
+    "ice": 0.3,
+    "ingredients": [
+      [
+        "Fernet",
+        35.0
+      ],
+      [
+        "Gaseosa de pomelo",
+        120.0
+      ],
+      [
+        "Jugo de limón",
+        10.0
+      ]
+    ],
+    "steps": [
+      "Enfriá el vaso alto y agregá hielo.",
+      "Verté fernet y jugo de limón en el vaso.",
+      "Completá con gaseosa de pomelo y mezclá una vez, con suavidad."
+    ],
+    "image": "img/072.webp"
+  },
+  {
+    "id": "r073",
+    "name": "Fernet con menta",
+    "category": "Fernet · Gancia · Aperitivos",
+    "flavor": "Herbal",
+    "level": "Fácil",
+    "time": 3,
+    "glass": "Vaso alto",
+    "ice": 0.3,
+    "ingredients": [
+      [
+        "Fernet",
+        30.0
+      ],
+      [
+        "Infusión de menta fría",
+        45.0
+      ],
+      [
+        "Jugo de limón",
+        15.0
+      ],
+      [
+        "Soda",
+        75.0
+      ],
+      [
+        "Almíbar",
+        12.0
+      ]
+    ],
+    "steps": [
+      "Enfriá el vaso alto y agregá hielo.",
+      "Verté fernet, infusión de menta fría, jugo de limón y almíbar en el vaso.",
+      "Completá con soda y mezclá una vez, con suavidad."
+    ],
+    "image": "img/073.webp"
+  },
+  {
+    "id": "r074",
+    "name": "Gancia batido",
+    "category": "Fernet · Gancia · Aperitivos",
+    "flavor": "Cítrico",
+    "level": "Media",
+    "time": 5,
+    "glass": "Copa cóctel",
+    "ice": 0,
+    "ingredients": [
+      [
+        "Gancia",
+        65.0
+      ],
+      [
+        "Jugo de limón",
+        23.0
+      ],
+      [
+        "Almíbar",
+        18.0
+      ]
+    ],
+    "steps": [
+      "Poné gancia, jugo de limón y almíbar en una coctelera con hielo.",
+      "Batí durante 12 segundos.",
+      "Colá en una copa previamente enfriada."
+    ],
+    "image": "img/074.webp"
+  },
+  {
+    "id": "r075",
+    "name": "Gancia con naranja",
+    "category": "Fernet · Gancia · Aperitivos",
+    "flavor": "Frutal",
+    "level": "Fácil",
+    "time": 3,
+    "glass": "Vaso alto",
+    "ice": 0.3,
+    "ingredients": [
+      [
+        "Gancia",
+        55.0
+      ],
+      [
+        "Jugo de naranja",
+        95.0
+      ],
+      [
+        "Soda",
+        35.0
+      ]
+    ],
+    "steps": [
+      "Enfriá el vaso alto y agregá hielo.",
+      "Verté gancia y jugo de naranja en el vaso.",
+      "Completá con soda y mezclá una vez, con suavidad."
+    ],
+    "image": "img/075.webp"
+  },
+  {
+    "id": "r076",
+    "name": "Gancia con tónica y pepino",
+    "category": "Fernet · Gancia · Aperitivos",
+    "flavor": "Herbal",
+    "level": "Fácil",
+    "time": 3,
+    "glass": "Vaso alto",
+    "ice": 0.3,
+    "ingredients": [
+      [
+        "Gancia",
+        50.0
+      ],
+      [
+        "Agua tónica",
+        110.0
+      ],
+      [
+        "Jugo de pepino",
+        30.0
+      ]
+    ],
+    "steps": [
+      "Enfriá el vaso alto y agregá hielo.",
+      "Verté gancia y jugo de pepino en el vaso.",
+      "Completá con agua tónica y mezclá una vez, con suavidad."
+    ],
+    "image": "img/076.webp"
+  },
+  {
+    "id": "r077",
+    "name": "Campari naranja",
+    "category": "Fernet · Gancia · Aperitivos",
+    "flavor": "Amargo",
+    "level": "Fácil",
+    "time": 3,
+    "glass": "Vaso alto",
+    "ice": 0.3,
+    "ingredients": [
+      [
+        "Campari",
+        45.0
+      ],
+      [
+        "Jugo de naranja",
+        120.0
+      ]
+    ],
+    "steps": [
+      "Enfriá el vaso alto y agregá hielo.",
+      "Verté campari y jugo de naranja en el vaso.",
+      "Mezclá brevemente con una cuchara y serví bien frío."
+    ],
+    "image": "img/077.webp"
+  },
+  {
+    "id": "r078",
+    "name": "Americano",
+    "category": "Fernet · Gancia · Aperitivos",
+    "flavor": "Amargo",
+    "level": "Fácil",
+    "time": 3,
+    "glass": "Vaso alto",
+    "ice": 0.3,
+    "ingredients": [
+      [
+        "Campari",
+        35.0
+      ],
+      [
+        "Vermut rosso",
+        35.0
+      ],
+      [
+        "Soda",
+        80.0
+      ]
+    ],
+    "steps": [
+      "Enfriá el vaso alto y agregá hielo.",
+      "Verté campari y vermut rosso en el vaso.",
+      "Completá con soda y mezclá una vez, con suavidad."
+    ],
+    "image": "img/078.webp"
+  },
+  {
+    "id": "r079",
+    "name": "Aperol Spritz",
+    "category": "Fernet · Gancia · Aperitivos",
+    "flavor": "Amargo",
+    "level": "Fácil",
+    "time": 3,
+    "glass": "Vaso alto",
+    "ice": 0.3,
+    "ingredients": [
+      [
+        "Aperol",
+        50.0
+      ],
+      [
+        "Espumante brut",
+        75.0
+      ],
+      [
+        "Soda",
+        25.0
+      ]
+    ],
+    "steps": [
+      "Enfriá el vaso alto y agregá hielo.",
+      "Verté aperol en el vaso.",
+      "Completá con espumante brut y soda y mezclá una vez, con suavidad."
+    ],
+    "image": "img/079.webp"
+  },
+  {
+    "id": "r080",
+    "name": "Cynar con pomelo",
+    "category": "Fernet · Gancia · Aperitivos",
+    "flavor": "Amargo",
+    "level": "Fácil",
+    "time": 3,
+    "glass": "Vaso alto",
+    "ice": 0.3,
+    "ingredients": [
+      [
+        "Cynar",
+        45.0
+      ],
+      [
+        "Jugo de pomelo",
+        85.0
+      ],
+      [
+        "Soda",
+        45.0
+      ]
+    ],
+    "steps": [
+      "Enfriá el vaso alto y agregá hielo.",
+      "Verté cynar y jugo de pomelo en el vaso.",
+      "Completá con soda y mezclá una vez, con suavidad."
+    ],
+    "image": "img/080.webp"
+  },
+  {
+    "id": "r081",
+    "name": "Amaretto Sour",
+    "category": "Licores",
+    "flavor": "Cítrico",
+    "level": "Media",
+    "time": 5,
+    "glass": "Copa cóctel",
+    "ice": 0,
+    "ingredients": [
+      [
+        "Amaretto",
+        55.0
+      ],
+      [
+        "Jugo de limón",
+        28.0
+      ],
+      [
+        "Almíbar",
+        5.0
+      ]
+    ],
+    "steps": [
+      "Poné amaretto, jugo de limón y almíbar en una coctelera con hielo.",
+      "Batí durante 12 segundos.",
+      "Colá en una copa previamente enfriada."
+    ],
+    "image": "img/081.webp"
+  },
+  {
+    "id": "r082",
+    "name": "Licor de café con leche",
+    "category": "Licores",
+    "flavor": "Café",
+    "level": "Fácil",
+    "time": 3,
+    "glass": "Vaso alto",
+    "ice": 0.3,
+    "ingredients": [
+      [
+        "Licor de café",
+        45.0
+      ],
+      [
+        "Leche",
+        110.0
+      ],
+      [
+        "Café espresso frío",
+        25.0
+      ]
+    ],
+    "steps": [
+      "Enfriá el vaso alto y agregá hielo.",
+      "Verté licor de café, leche y café espresso frío en el vaso.",
+      "Mezclá brevemente con una cuchara y serví bien frío."
+    ],
+    "image": "img/082.webp"
+  },
+  {
+    "id": "r083",
+    "name": "Limoncello Spritz",
+    "category": "Licores",
+    "flavor": "Cítrico",
+    "level": "Fácil",
+    "time": 3,
+    "glass": "Vaso alto",
+    "ice": 0.3,
+    "ingredients": [
+      [
+        "Limoncello",
+        45.0
+      ],
+      [
+        "Espumante brut",
+        75.0
+      ],
+      [
+        "Soda",
+        40.0
+      ]
+    ],
+    "steps": [
+      "Enfriá el vaso alto y agregá hielo.",
+      "Verté limoncello en el vaso.",
+      "Completá con espumante brut y soda y mezclá una vez, con suavidad."
+    ],
+    "image": "img/083.webp"
+  },
+  {
+    "id": "r084",
+    "name": "Grasshopper",
+    "category": "Licores",
+    "flavor": "Cremoso",
+    "level": "Media",
+    "time": 5,
+    "glass": "Copa cóctel",
+    "ice": 0,
+    "ingredients": [
+      [
+        "Licor de menta",
+        30.0
+      ],
+      [
+        "Licor de cacao blanco",
+        30.0
+      ],
+      [
+        "Crema de leche",
+        35.0
+      ]
+    ],
+    "steps": [
+      "Poné licor de menta, licor de cacao blanco y crema de leche en una coctelera con hielo.",
+      "Batí durante 12 segundos.",
+      "Colá en una copa previamente enfriada."
+    ],
+    "image": "img/084.webp"
+  },
+  {
+    "id": "r085",
+    "name": "Durazno con tónica",
+    "category": "Licores",
+    "flavor": "Frutal",
+    "level": "Fácil",
+    "time": 3,
+    "glass": "Vaso alto",
+    "ice": 0.3,
+    "ingredients": [
+      [
+        "Licor de durazno",
+        45.0
+      ],
+      [
+        "Agua tónica",
+        110.0
+      ],
+      [
+        "Jugo de limón",
+        15.0
+      ]
+    ],
+    "steps": [
+      "Enfriá el vaso alto y agregá hielo.",
+      "Verté licor de durazno y jugo de limón en el vaso.",
+      "Completá con agua tónica y mezclá una vez, con suavidad."
+    ],
+    "image": "img/085.webp"
+  },
+  {
+    "id": "r086",
+    "name": "Licor de coco con maracuyá",
+    "category": "Licores",
+    "flavor": "Tropical",
+    "level": "Fácil",
+    "time": 3,
+    "glass": "Vaso alto",
+    "ice": 0.3,
+    "ingredients": [
+      [
+        "Licor de coco",
+        45.0
+      ],
+      [
+        "Pulpa de maracuyá",
+        35.0
+      ],
+      [
+        "Jugo de naranja",
+        75.0
+      ],
+      [
+        "Soda",
+        35.0
+      ]
+    ],
+    "steps": [
+      "Enfriá el vaso alto y agregá hielo.",
+      "Verté licor de coco, pulpa de maracuyá y jugo de naranja en el vaso.",
+      "Completá con soda y mezclá una vez, con suavidad."
+    ],
+    "image": "img/086.webp"
+  },
+  {
+    "id": "r087",
+    "name": "Licor de chocolate con banana",
+    "category": "Licores",
+    "flavor": "Cremoso",
+    "level": "Media",
+    "time": 6,
+    "glass": "Vaso alto",
+    "ice": 0.2,
+    "ingredients": [
+      [
+        "Licor de cacao",
+        40.0
+      ],
+      [
+        "Puré de banana",
+        60.0
+      ],
+      [
+        "Leche",
+        90.0
+      ]
+    ],
+    "steps": [
+      "Poné licor de cacao, puré de banana y leche en la licuadora.",
+      "Agregá hielo picado de a poco y licuá hasta que quede parejo.",
+      "Serví enseguida en un vaso frío."
+    ],
+    "image": "img/087.webp"
+  },
+  {
+    "id": "r088",
+    "name": "Licor de naranja con té negro",
+    "category": "Licores",
+    "flavor": "Cítrico",
+    "level": "Fácil",
+    "time": 3,
+    "glass": "Vaso alto",
+    "ice": 0.3,
+    "ingredients": [
+      [
+        "Licor de naranja",
+        40.0
+      ],
+      [
+        "Té negro frío",
+        115.0
+      ],
+      [
+        "Jugo de limón",
+        15.0
+      ],
+      [
+        "Jarabe de miel",
+        10.0
+      ]
+    ],
+    "steps": [
+      "Enfriá el vaso alto y agregá hielo.",
+      "Verté licor de naranja, té negro frío, jugo de limón y jarabe de miel en el vaso.",
+      "Mezclá brevemente con una cuchara y serví bien frío."
+    ],
+    "image": "img/088.webp"
+  },
+  {
+    "id": "r089",
+    "name": "Licor de dulce de leche y canela",
+    "category": "Licores",
+    "flavor": "Cremoso",
+    "level": "Media",
+    "time": 5,
+    "glass": "Copa cóctel",
+    "ice": 0,
+    "ingredients": [
+      [
+        "Licor de dulce de leche",
+        50.0
+      ],
+      [
+        "Leche",
+        70.0
+      ],
+      [
+        "Jarabe de canela",
+        10.0
+      ]
+    ],
+    "steps": [
+      "Poné licor de dulce de leche, leche y jarabe de canela en una coctelera con hielo.",
+      "Batí durante 12 segundos.",
+      "Colá en una copa previamente enfriada."
+    ],
+    "image": "img/089.webp"
+  },
+  {
+    "id": "r090",
+    "name": "Licor de manzana con jengibre",
+    "category": "Licores",
+    "flavor": "Picante",
+    "level": "Fácil",
+    "time": 3,
+    "glass": "Vaso alto",
+    "ice": 0.3,
+    "ingredients": [
+      [
+        "Licor de manzana verde",
+        45.0
+      ],
+      [
+        "Gaseosa de jengibre",
+        110.0
+      ],
+      [
+        "Jugo de lima",
+        15.0
+      ]
+    ],
+    "steps": [
+      "Enfriá el vaso alto y agregá hielo.",
+      "Verté licor de manzana verde y jugo de lima en el vaso.",
+      "Completá con gaseosa de jengibre y mezclá una vez, con suavidad."
+    ],
+    "image": "img/090.webp"
+  },
+  {
+    "id": "r091",
+    "name": "Limonada de menta y jengibre",
+    "category": "Sin alcohol",
+    "flavor": "Picante",
+    "level": "Fácil",
+    "time": 3,
+    "glass": "Vaso alto",
+    "ice": 0.3,
+    "ingredients": [
+      [
+        "Jugo de limón",
+        35.0
+      ],
+      [
+        "Infusión de menta fría",
+        60.0
+      ],
+      [
+        "Jarabe de jengibre",
+        20.0
+      ],
+      [
+        "Soda",
+        100.0
+      ]
+    ],
+    "steps": [
+      "Enfriá el vaso alto y agregá hielo.",
+      "Verté jugo de limón, infusión de menta fría y jarabe de jengibre en el vaso.",
+      "Completá con soda y mezclá una vez, con suavidad."
+    ],
+    "image": "img/091.webp"
+  },
+  {
+    "id": "r092",
+    "name": "Shirley Temple",
+    "category": "Sin alcohol",
+    "flavor": "Dulce",
+    "level": "Fácil",
+    "time": 3,
+    "glass": "Vaso alto",
+    "ice": 0.3,
+    "ingredients": [
+      [
+        "Gaseosa lima-limón",
+        140.0
+      ],
+      [
+        "Granadina",
+        15.0
+      ],
+      [
+        "Jugo de lima",
+        12.0
+      ]
+    ],
+    "steps": [
+      "Enfriá el vaso alto y agregá hielo.",
+      "Verté granadina y jugo de lima en el vaso.",
+      "Completá con gaseosa lima-limón y mezclá una vez, con suavidad."
+    ],
+    "image": "img/092.webp"
+  },
+  {
+    "id": "r093",
+    "name": "Piña colada sin alcohol",
+    "category": "Sin alcohol",
+    "flavor": "Cremoso",
+    "level": "Media",
+    "time": 6,
+    "glass": "Vaso alto",
+    "ice": 0.2,
+    "ingredients": [
+      [
+        "Jugo de ananá",
+        135.0
+      ],
+      [
+        "Crema de coco",
+        45.0
+      ],
+      [
+        "Jugo de lima",
+        12.0
+      ]
+    ],
+    "steps": [
+      "Poné jugo de ananá, crema de coco y jugo de lima en la licuadora.",
+      "Agregá hielo picado de a poco y licuá hasta que quede parejo.",
+      "Serví enseguida en un vaso frío."
+    ],
+    "image": "img/093.webp"
+  },
+  {
+    "id": "r094",
+    "name": "Pomelo con romero",
+    "category": "Sin alcohol",
+    "flavor": "Herbal",
+    "level": "Fácil",
+    "time": 3,
+    "glass": "Vaso alto",
+    "ice": 0.3,
+    "ingredients": [
+      [
+        "Jugo de pomelo",
+        95.0
+      ],
+      [
+        "Infusión de romero fría",
+        35.0
+      ],
+      [
+        "Almíbar",
+        15.0
+      ],
+      [
+        "Soda",
+        70.0
+      ]
+    ],
+    "steps": [
+      "Enfriá el vaso alto y agregá hielo.",
+      "Verté jugo de pomelo, infusión de romero fría y almíbar en el vaso.",
+      "Completá con soda y mezclá una vez, con suavidad."
+    ],
+    "image": "img/094.webp"
+  },
+  {
+    "id": "r095",
+    "name": "Fizz de frutilla y albahaca",
+    "category": "Sin alcohol",
+    "flavor": "Frutal",
+    "level": "Fácil",
+    "time": 3,
+    "glass": "Vaso alto",
+    "ice": 0.3,
+    "ingredients": [
+      [
+        "Puré de frutilla",
+        55.0
+      ],
+      [
+        "Jugo de limón",
+        20.0
+      ],
+      [
+        "Jugo de albahaca",
+        8.0
+      ],
+      [
+        "Almíbar",
+        15.0
+      ],
+      [
+        "Soda",
+        100.0
+      ]
+    ],
+    "steps": [
+      "Enfriá el vaso alto y agregá hielo.",
+      "Verté puré de frutilla, jugo de limón, jugo de albahaca y almíbar en el vaso.",
+      "Completá con soda y mezclá una vez, con suavidad."
+    ],
+    "image": "img/095.webp"
+  },
+  {
+    "id": "r096",
+    "name": "Té frío de durazno",
+    "category": "Sin alcohol",
+    "flavor": "Frutal",
+    "level": "Fácil",
+    "time": 3,
+    "glass": "Vaso alto",
+    "ice": 0.3,
+    "ingredients": [
+      [
+        "Té negro frío",
+        115.0
+      ],
+      [
+        "Jugo de durazno",
+        70.0
+      ],
+      [
+        "Jugo de limón",
+        15.0
+      ],
+      [
+        "Almíbar",
+        12.0
+      ]
+    ],
+    "steps": [
+      "Enfriá el vaso alto y agregá hielo.",
+      "Verté té negro frío, jugo de durazno, jugo de limón y almíbar en el vaso.",
+      "Mezclá brevemente con una cuchara y serví bien frío."
+    ],
+    "image": "img/096.webp"
+  },
+  {
+    "id": "r097",
+    "name": "Atardecer de maracuyá",
+    "category": "Sin alcohol",
+    "flavor": "Tropical",
+    "level": "Fácil",
+    "time": 4,
+    "glass": "Vaso alto",
+    "ice": 0.32,
+    "ingredients": [
+      [
+        "Pulpa de maracuyá",
+        35.0
+      ],
+      [
+        "Jugo de naranja",
+        130.0
+      ],
+      [
+        "Granadina",
+        12.0
+      ]
+    ],
+    "steps": [
+      "Llená un vaso alto con hielo.",
+      "Agregá pulpa de maracuyá y jugo de naranja y mezclá.",
+      "Verté granadina por el costado y dejá que baje al fondo."
+    ],
+    "image": "img/097.webp"
+  },
+  {
+    "id": "r098",
+    "name": "Sandía con pepino",
+    "category": "Sin alcohol",
+    "flavor": "Refrescante",
+    "level": "Fácil",
+    "time": 3,
+    "glass": "Vaso alto",
+    "ice": 0.3,
+    "ingredients": [
+      [
+        "Jugo de sandía",
+        110.0
+      ],
+      [
+        "Jugo de pepino",
+        50.0
+      ],
+      [
+        "Jugo de lima",
+        15.0
+      ],
+      [
+        "Soda",
+        50.0
+      ]
+    ],
+    "steps": [
+      "Enfriá el vaso alto y agregá hielo.",
+      "Verté jugo de sandía, jugo de pepino y jugo de lima en el vaso.",
+      "Completá con soda y mezclá una vez, con suavidad."
+    ],
+    "image": "img/098.webp"
+  },
+  {
+    "id": "r099",
+    "name": "Batido de banana y cacao",
+    "category": "Sin alcohol",
+    "flavor": "Cremoso",
+    "level": "Media",
+    "time": 6,
+    "glass": "Vaso alto",
+    "ice": 0.2,
+    "ingredients": [
+      [
+        "Puré de banana",
+        75.0
+      ],
+      [
+        "Leche",
+        125.0
+      ],
+      [
+        "Jarabe de cacao",
+        20.0
+      ]
+    ],
+    "steps": [
+      "Poné puré de banana, leche y jarabe de cacao en la licuadora.",
+      "Agregá hielo picado de a poco y licuá hasta que quede parejo.",
+      "Serví enseguida en un vaso frío."
+    ],
+    "image": "img/099.webp"
+  },
+  {
+    "id": "r100",
+    "name": "Manzana con canela y soda",
+    "category": "Sin alcohol",
+    "flavor": "Especiado",
+    "level": "Fácil",
+    "time": 3,
+    "glass": "Vaso alto",
+    "ice": 0.3,
+    "ingredients": [
+      [
+        "Jugo de manzana",
+        115.0
+      ],
+      [
+        "Jarabe de canela",
+        15.0
+      ],
+      [
+        "Jugo de limón",
+        15.0
+      ],
+      [
+        "Soda",
+        70.0
+      ]
+    ],
+    "steps": [
+      "Enfriá el vaso alto y agregá hielo.",
+      "Verté jugo de manzana, jarabe de canela y jugo de limón en el vaso.",
+      "Completá con soda y mezclá una vez, con suavidad."
+    ],
+    "image": "img/100.webp"
+  }
+]
